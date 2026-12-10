@@ -40,7 +40,7 @@ compileJava.dependsOn spotlessApply
 
 spotless {
     java {
-        googleJavaFormat('2.0.0').aosp()
+        googleJavaFormat().aosp()
         target 'src/**/*.java'
         removeUnusedImports()
     }
