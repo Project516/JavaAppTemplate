@@ -4,10 +4,10 @@
 
 **Requirements**
 
-- **Java JDK**: Java 8 or newer installed and `JAVA_HOME` configured.
+- **Java JDK**: JDK 17 or newer installed and `JAVA_HOME` configured, to run Gradle.
   - If you are on a Unix system (MacOS/Linux), [SDKMAN](https://sdkman.io) is a great tool for managing JDKs.
-  - Also prefer the latest LTS JDK (currently 25) as it has newer features and fixes.
-    - Java 8 support is kept, because it is hard to find an unsupported device.
+  - Prefer the latest LTS JDK (currently 25) as it has newer features and fixes.
+  - The app itself targets Java 8, so the built JAR runs on Java 8 or newer. Gradle downloads the Java 8 toolchain it compiles with.
 
 **Quick start - Terminal**
 
